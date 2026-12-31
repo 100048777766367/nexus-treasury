@@ -1,7 +1,7 @@
 {
-    "epoch": 182,
+    "epoch": 183,
     "topological_invariant_index": 0.8727,
-    "braid_cid": "0x7a3b34305fcb35b527b3a3298e19fd2440ce3d91b01d41c86f77819b0d43f52f",
+    "braid_cid": "0x3a2122bb6cd7e486ac555783dc57955897330dcaa10fc57fe3aeb314cc4727fe",
     "vault_balances": {
         "total_available_usd": 1.1574,
         "operational_stream_50": 0.5787,
@@ -9,12 +9,6 @@
         "patron_reward_pool_20": 0.2315
     },
     "history_braids": [
-        {
-            "epoch": 133,
-            "braid_cid": "0x8d75cc5bb1db2eba4f919e2f185aec678f71141038e48041be3251c5dc361481",
-            "delta": 0.0,
-            "reason": "Tensegrity_11_Strata_Equilibrium"
-        },
         {
             "epoch": 134,
             "braid_cid": "0x34533be4c3dc01077bacb3371e588e2f144546e24230201fd20e7a8032a4b77e",
@@ -306,6 +300,12 @@
         {
             "epoch": 182,
             "braid_cid": "0x7a3b34305fcb35b527b3a3298e19fd2440ce3d91b01d41c86f77819b0d43f52f",
+            "delta": 0.0,
+            "reason": "Tensegrity_11_Strata_Equilibrium"
+        },
+        {
+            "epoch": 183,
+            "braid_cid": "0x3a2122bb6cd7e486ac555783dc57955897330dcaa10fc57fe3aeb314cc4727fe",
             "delta": 0.0,
             "reason": "Tensegrity_11_Strata_Equilibrium"
         }
